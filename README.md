@@ -8,7 +8,13 @@ _Coming soon_
 _Coming soon_
 
 ## Setup
-_Coming soon_
+Requires Python 3.12.
+
+```bash
+py -3.12 -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+```
 
 ## Usage
 _Coming soon_
