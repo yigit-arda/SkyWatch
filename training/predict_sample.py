@@ -5,8 +5,10 @@ from ultralytics import YOLO
 
 ROOT = Path(__file__).resolve().parents[1]
 IMAGE_PATH = ROOT / "data" / "VisDrone" / "images" / "test" / "0000006_01275_d_0000004.jpg"
+MODEL_PATH = ROOT / "runs" / "yolo11n_visdrone" / "weights" / "best.pt"
 
-model = YOLO("yolo11n.pt")
+
+model = YOLO(str(MODEL_PATH))
 results = model.predict(str(IMAGE_PATH), conf=0.25, imgsz=1280)
 result = results[0]
 
